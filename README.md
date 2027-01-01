@@ -1,8 +1,8 @@
-# Matter ESP32 M-Bus Adapter
+# ESP32 M-Bus Adapter
 
 An ESP32-C6 adapter board for wired [M-Bus](https://en.wikipedia.org/wiki/Meter-Bus)
 (EN 13757) meters, with firmware examples that expose meter readings to a
-[Matter](https://csa-iot.org/all-solutions/matter/) fabric over Thread.
+[Matter](https://csa-iot.org/all-solutions/matter/) fabric over Thread and using ESPHome.
 
 It is built around an **ESP32-C6** (native 802.15.4 radio) and a custom PCB that
 provides the M-Bus master side: the ~36 V/~24 V bus supply, the mark/space
@@ -20,9 +20,10 @@ board's M+/M- terminals.
 
 ## Examples
 
-| Example | Device | Matter device type |
+| Example | Device | Type |
 |---------|--------|--------------------|
-| [KamstrupMultical403](examples/matter/KamstrupMultical403) | Kamstrup MULTICAL 403 heat meter | Custom Heat Meter cluster, with Flow Measurement |
+| [KamstrupMultical403](examples/matter/KamstrupMultical403) | Kamstrup MULTICAL 403 heat meter | Matter, Custom Heat Meter cluster, with Flow Measurement |
+| [KamstrupMultical403](examples/esphome/KamstrupMultical403) | Kamstrup MULTICAL 403 heat meter | ESPHome |
 
 Each example's README covers building, flashing, bring-up modes and the factory
 reset gesture.
