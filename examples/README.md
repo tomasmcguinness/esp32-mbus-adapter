@@ -12,4 +12,4 @@ Firmware examples for the ESP32 M-Bus Adapter. Each one is standalone, so build 
 
 | Example | Device | Notes |
 |---------|--------|-------|
-| [esphome](esphome) | Kamstrup MULTICAL 403 simulator | Uses the [hn/esphome-mbus](https://github.com/hn/esphome-mbus) external component |
+| [KamstrupMultical403](KamstrupMultical403) | Kamstrup MULTICAL 403 simulator | Uses the [hn/esphome-mbus](https://github.com/hn/esphome-mbus) external component |
