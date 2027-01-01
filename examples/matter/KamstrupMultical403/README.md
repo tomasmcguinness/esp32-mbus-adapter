@@ -1,9 +1,5 @@
 # Matter Heat Meter - Kamstrup MULTICAL 403
 
-> ⚠️ **Work in progress.** So far this has been exercised against the
-> [simulator](../../../tools/kamstrup-403-sim) rather than a wide range of real
-> meters. Expect breaking changes.
-
 This example turns the M-Bus adapter into a Matter accessory for a
 [Kamstrup MULTICAL 403](https://www.kamstrup.com/en-en/heat-solutions/meters-devices/meters/multical-403)
 heat meter. The adapter polls the meter over wired M-Bus and exposes its
