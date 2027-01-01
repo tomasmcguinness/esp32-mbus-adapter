@@ -1,9 +1,5 @@
 # Matter ESP32 M-Bus Adapter
 
-> ⚠️ **Work in progress.** This project is under active development and is not
-> finished. Nothing here should be considered stable or production-ready. Expect
-> breaking changes, incomplete features and rough edges.
-
 An ESP32-C6 adapter board for wired [M-Bus](https://en.wikipedia.org/wiki/Meter-Bus)
 (EN 13757) meters, with firmware examples that expose meter readings to a
 [Matter](https://csa-iot.org/all-solutions/matter/) fabric over Thread.
