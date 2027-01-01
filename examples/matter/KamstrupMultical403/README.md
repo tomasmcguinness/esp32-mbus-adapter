@@ -79,11 +79,6 @@ its own `-DSDKCONFIG`; if you do need to re-seed one, delete it first.
 
 BLE is used for commissioning in both cases.
 
-**Thread is the supported configuration.** On revision F hardware Wi-Fi
-brownout-reset the board at association. Wi-Fi has not been re-checked on
-revision G, where the 3V3 LDO (U4, AP2112K-3.3) shares the USB +5V rail with
-the M-Bus boost converter. See the supply notes in `main.cpp`.
-
 ## Factory reset
 
 **SW2** is the ESP32-C6 BOOT button (net `BOOT` → IO9). Hold it for **five
