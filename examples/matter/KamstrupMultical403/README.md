@@ -106,7 +106,6 @@ on its own, start with [`tools/pcb-test`](../../../tools/pcb-test).
 
 ## Known limitations
 
-- Wi-Fi is not supported (see above).
 - The custom cluster uses the Matter **test** vendor ID `0xFFF1`. A real product
   would need an allocated Vendor ID.
 - Raw RX hex logging is enabled in `mbus.cpp` (`MBUS_LOG_RAW_RX`) and should be
